@@ -42,6 +42,7 @@ No requiere instalar dependencias.
 1. Clonar el repositorio: `git clone https://github.com/caceressalgadorauljulian/la-granja-fruta-congelada.git`
 2. Entrar a la carpeta: `cd la-granja-fruta-congelada`
 3. Base de datos: ejecutar `base-datos/bd-la-granja.sql` en un gestor PostgreSQL (por ejemplo, el editor SQL de Supabase).
+   **Advertencia:** el script elimina (`DROP TABLE`) las tablas existentes antes de crearlas. No lo ejecutes en una base de datos con datos que quieras conservar.
 
 ## Uso
 
