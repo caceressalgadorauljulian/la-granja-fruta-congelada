@@ -1,0 +1,16 @@
+# Secretos y configuración local
+.env
+*.env
+
+# Dependencias
+node_modules/
+
+# Archivos temporales y del sistema
+*.log
+*.tmp
+~$*
+Thumbs.db
+.DS_Store
+
+# Editores
+.vscode/
